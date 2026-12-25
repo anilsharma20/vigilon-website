@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JEZFE3C7RF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JEZFE3C7RF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DF-030 course access | VigilON</title>
+<meta name="description" content="Private course page for enrolled DF-030 students.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  :root{
+    --hdr-line:var(--l-line); --hdr-ink:var(--l-ink); --hdr-ink-soft:var(--l-ink-soft);
+    --tab-bg:var(--l-bg-raised); --tab-active-bg:var(--l-teal-deep); --tab-active-ink:#fff;
+    --ft-line:var(--d-line); --ft-ink-soft:var(--d-ink-soft); --ft-ink:var(--d-ink); --ft-accent:var(--d-mint);
+    --ft-tag-bg:var(--d-mint-soft); --ft-tag-ink:var(--d-mint); --ft-input-bg:#142420; --ft-btn-ink:#06201b;
+  }
+  body{background:var(--l-bg);color:var(--l-ink);}
+  header{background:rgba(240,242,238,0.92);}
+  .cta-btn.primary{background:var(--l-teal-deep);color:#fff;}
+  .cta-btn.primary:hover{background:var(--l-teal);box-shadow:var(--shadow-md);}
+  .cta-btn.ghost{background:transparent;border:1px solid var(--l-line);color:var(--l-ink);}
+  .cta-btn.ghost:hover{background:var(--l-ink);color:#fff;}
+  footer{background:var(--d-bg);}
+
+  /* hero */
+  .p-hero{padding:64px 0 60px;border-bottom:1px solid var(--l-line);position:relative;overflow:hidden;}
+  .p-hero::before{content:"";position:absolute;top:-80px;right:-140px;width:520px;height:520px;background:radial-gradient(circle, rgba(15,122,108,0.12) 0%, rgba(15,122,108,0) 70%);pointer-events:none;}
+  .p-hero .wrap{position:relative;z-index:1;}
+  .crumb{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-ink-soft);margin-bottom:20px;}
+  .crumb a{color:var(--l-teal-deep);text-decoration:none;}
+  .file-tag{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);background:var(--l-teal-tint);border:1px solid var(--l-teal);padding:6px 12px;border-radius:20px;margin-bottom:22px;}
+  .file-tag .dot{width:6px;height:6px;background:var(--l-amber);border-radius:50%;}
+  .p-hero h1{font-size:46px;line-height:1.08;letter-spacing:-0.01em;max-width:16ch;margin-bottom:18px;}
+  .p-hero p.lede{font-size:17.5px;color:var(--l-ink-soft);max-width:60ch;margin-bottom:24px;}
+  .meta-row{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--l-ink-soft);font-family:'IBM Plex Mono',monospace;margin-bottom:28px;}
+  .meta-row span{display:flex;align-items:center;gap:6px;}
+  .meta-row .sw{width:5px;height:5px;background:var(--l-teal);border-radius:50%;}
+  .p-hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+
+  /* article body */
+  .article{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .article .wrap{max-width:900px;}
+  .article-col{max-width:72ch;}
+  .article h2{font-size:28px;margin:0 0 16px;}
+  .article-col p{font-size:16px;line-height:1.7;color:var(--l-ink-soft);margin-bottom:18px;}
+  .article section + section{margin-top:48px;}
+
+  /* five domains */
+  .domain-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:8px;}
+  .domain-card{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:22px 18px;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;}
+  .domain-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--l-teal);}
+  .domain-card .icon-box{width:38px;height:38px;border-radius:8px;background:var(--l-teal-tint);display:flex;align-items:center;justify-content:center;margin-bottom:14px;}
+  .domain-card h4{font-size:15.5px;margin-bottom:6px;}
+  .domain-card p{font-size:12.5px;color:var(--l-ink-soft);margin-bottom:10px;}
+  .domain-card .course-ref{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);text-decoration:none;font-weight:600;}
+  .domain-card .course-ref:hover{text-decoration:underline;}
+
+  /* callout (golden rule) */
+  .callout{background:var(--l-amber-tint);border:1px solid var(--l-amber);border-radius:var(--radius);padding:28px 30px;margin:8px 0;}
+  .callout .tag{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8a5220;background:#fff;padding:4px 10px;border-radius:12px;margin-bottom:14px;}
+  .callout h3{font-size:19px;margin-bottom:10px;}
+  .callout p{font-size:15px;color:#5c4423;line-height:1.65;max-width:68ch;margin:0;}
+
+  /* scenario box */
+  .scenario-box{background:var(--l-bg-raised);border-left:3px solid var(--l-teal);border-radius:0 var(--radius) var(--radius) 0;padding:24px 28px;margin:8px 0;}
+  .scenario-box .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);margin-bottom:10px;display:block;}
+  .scenario-box p{font-size:15px;color:var(--l-ink-soft);line-height:1.65;margin:0;}
+
+  /* knowledge check */
+  .kcheck{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow-sm);}
+  .kcheck h3{font-size:18px;margin-bottom:14px;}
+  .kcheck ol{margin:0;padding-left:20px;}
+  .kcheck li{font-size:15px;color:var(--l-ink-soft);margin-bottom:10px;line-height:1.5;}
+  .kcheck li::marker{color:var(--l-teal-deep);font-weight:600;}
+
+  /* CTA */
+  .cta-wrap{padding:0 0 96px;}
+  .cta-banner{background:linear-gradient(120deg,var(--l-teal-deep) 0%,#0a4f46 45%,#0d3d35 100%);border-radius:16px;padding:56px 48px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative;overflow:hidden;}
+  .cta-banner::before{content:"";position:absolute;right:-60px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle, rgba(217,138,52,0.30) 0%, rgba(217,138,52,0) 70%);}
+  .cta-banner h2{font-size:27px;max-width:18ch;margin-bottom:8px;color:#fff;}
+  .cta-banner p{font-size:14.5px;max-width:40ch;color:#cfe6e0;margin:0;}
+  .cta-banner-ctas{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:1;}
+  .cta-btn.on-dark{background:var(--l-amber);color:#fff;}
+  .cta-btn.on-dark:hover{background:#c07322;}
+  .cta-btn.outline-dark{background:transparent;border:1px solid rgba(255,255,255,0.4);color:#fff;}
+  .cta-btn.outline-dark:hover{background:rgba(255,255,255,0.1);}
+
+  @media (max-width:980px){.domain-grid{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:880px){
+    .p-hero h1{font-size:32px;}
+    .domain-grid{grid-template-columns:1fr 1fr;}
+    .cta-banner{padding:36px 24px;}
+  }
+
+  .wrap.narrow{max-width:900px;}
+  .p-hero h1{max-width:22ch;}
+  .dl{margin:22px 0 0;font-size:15px;color:var(--l-ink-soft);}
+  .dl a{color:var(--l-teal-deep);font-weight:600;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0;}
+  .step{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:20px 18px;box-shadow:var(--shadow-sm);}
+  .step b{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);margin-bottom:8px;}
+  .step p{font-size:14px;color:var(--l-ink-soft);margin:0;line-height:1.5;}
+  .mods{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .mods h2,.cert h2,.enrol h2,.faq h2{font-size:28px;margin:0 0 10px;}
+  .mods .sub{color:var(--l-ink-soft);max-width:62ch;margin:0 0 32px;font-size:16px;line-height:1.6;}
+  .mod{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);margin-bottom:28px;scroll-margin-top:90px;}
+  .mod-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:6px;}
+  .mod-n{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);background:var(--l-teal-tint);border:1px solid var(--l-teal);padding:4px 10px;border-radius:14px;}
+  .mod h3{font-size:22px;margin:0;}
+  .mod-meta{display:flex;gap:14px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-ink-soft);width:100%;}
+  .mod-desc{font-size:15.5px;color:var(--l-ink-soft);line-height:1.6;margin:10px 0 18px;max-width:68ch;}
+  .player{position:relative;aspect-ratio:16/9;background:#0a1210 radial-gradient(600px 300px at 80% 0%,rgba(55,214,179,.22),transparent);border-radius:12px;overflow:hidden;}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .play{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;gap:14px;background:transparent;border:0;color:#fff;font:600 18px 'IBM Plex Sans',sans-serif;cursor:pointer;}
+  .play .tri{width:64px;height:64px;border-radius:50%;background:var(--l-teal);display:grid;place-items:center;}
+  .play .tri::after{content:"";margin-left:5px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;}
+  .play:hover .tri{background:var(--l-teal-deep);}
+  .play:focus-visible{outline:3px solid var(--l-amber);outline-offset:-6px;}
+  .yt-note{font-size:12.5px;color:var(--l-ink-soft);margin:10px 0 18px;}
+  .yt-note a{color:var(--l-teal-deep);}
+  .act{border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg-raised);margin-bottom:16px;}
+  .act summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:15px;}
+  .act-body{padding:0 18px 16px;font-size:15px;color:var(--l-ink-soft);line-height:1.6;}
+  .act-body ol,.facts{padding-left:20px;margin:8px 0;}
+  .act-body li,.facts li{margin-bottom:6px;}
+  table.cmd{border-collapse:collapse;margin:10px 0 14px;width:100%;font-size:13.5px;}
+  table.cmd th,table.cmd td{border:1px solid var(--l-line);padding:8px 12px;text-align:left;vertical-align:top;}
+  table.cmd th{background:#fff;font-weight:600;white-space:nowrap;}
+  code{font-family:'IBM Plex Mono',monospace;font-size:.9em;word-break:break-all;}
+  .note{background:var(--l-amber-tint);border:1px solid var(--l-amber);border-radius:10px;padding:14px 18px;font-size:14.5px;color:#5c4423;line-height:1.6;margin:0 0 16px;}
+  .scenario-box{background:var(--l-bg-raised);border-left:3px solid var(--l-teal);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:0 0 16px;}
+  .scenario-box .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);display:block;margin-bottom:8px;}
+  .scenario-box p{font-size:14.5px;color:var(--l-ink-soft);margin:8px 0 0;}
+  .facts{font-size:14.5px;color:var(--l-ink-soft);line-height:1.55;}
+  .cta-btn.disabled{opacity:.55;cursor:not-allowed;pointer-events:none;}
+  .cert,.enrol,.faq{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .cert p,.faq p{font-size:16px;color:var(--l-ink-soft);line-height:1.7;max-width:70ch;margin:0 0 16px;}
+  .cert ul{color:var(--l-ink-soft);line-height:1.7;padding-left:20px;max-width:70ch;}
+  .enrol form{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);max-width:640px;margin-top:20px;}
+  .enrol label{display:block;font-size:13.5px;font-weight:600;margin:0 0 6px;}
+  .enrol input[type=text],.enrol input[type=email],.enrol select{width:100%;padding:11px 12px;border:1px solid var(--l-line);border-radius:8px;font:inherit;margin-bottom:16px;background:#fff;}
+  .enrol .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.5;color:var(--l-ink-soft);}
+  .enrol .consent input{margin-top:3px;}
+  .enrol .sent{display:none;background:var(--l-teal-tint);border:1px solid var(--l-teal);border-radius:10px;padding:16px 18px;margin-top:16px;font-size:15px;}
+  .enrol .err{display:none;color:#a33;font-size:14px;margin-top:10px;}
+  .enrol button.cta-btn{border:0;cursor:pointer;font:inherit;font-weight:600;}
+  .faq details{border-bottom:1px solid var(--l-line);padding:14px 0;max-width:70ch;}
+  .faq summary{cursor:pointer;font-weight:600;}
+  .faq details p{margin:10px 0 0;}
+  @media (max-width:880px){.steps{grid-template-columns:1fr 1fr;}.mod{padding:20px;}}
+
+  .price-tag{display:inline-flex;align-items:baseline;gap:10px;margin:18px 0 0;}
+  .price-tag b{font-size:40px;font-family:'IBM Plex Sans',sans-serif;color:var(--l-teal-deep);}
+  .price-tag span{font-size:14px;color:var(--l-ink-soft);}
+  .syl{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .syl h2{font-size:28px;margin:0 0 10px;}
+  .syl .sub{color:var(--l-ink-soft);max-width:62ch;margin:0 0 28px;font-size:16px;line-height:1.6;}
+  .syl-grid{display:grid;grid-template-columns:1fr;gap:14px;}
+  .syl-item{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow-sm);}
+  .syl-item .mod-n{display:inline-block;margin-bottom:8px;}
+  .syl-item h3{font-size:19px;margin:0 0 6px;}
+  .syl-item p{margin:0;color:var(--l-ink-soft);font-size:15px;line-height:1.55;}
+  .buybox{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);max-width:640px;margin-top:20px;}
+  .buybox ul{padding-left:20px;color:var(--l-ink-soft);line-height:1.7;margin:10px 0 18px;}
+  .legal{font-size:13.5px;color:var(--l-ink-soft);margin-top:14px;}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav-row">
+    <a href="../index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none">
+        <path d="M7 5l9 21 9-21" stroke="#0a4f46" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 6v5" stroke="#d98a34" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M12.5 8a5 5 0 107 0" stroke="#d98a34" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      VigilON
+    </a>
+    <div class="tab-switch">
+      <div class="tab-dd">
+        <a href="../compliance.html"><span class="sw"></span><span class="label">Compliance</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="CMMC resources">
+          <a role="menuitem" href="/cmmc-level-1-guide">Explore the CMMC Level 1 Guide</a>
+          <a role="menuitem" href="/cmmc-level-1-readiness-check">CMMC Level 1 Readiness Check</a>
+          <span class="dd-soon" aria-disabled="true">Explore the CMMC Level 2 Guide<em>Coming soon</em></span>
+          <a role="menuitem" href="/cmmc-level-2-score-calculator">CMMC Level 2 Score Calculator</a>
+        </div></div>
+      </div>
+      <div class="tab-dd">
+        <a href="../courses.html" class="active"><span class="sw"></span><span class="label">Digital Forensics</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="Digital forensics">
+          <a role="menuitem" href="/courses.html#courses">Course catalog</a>
+          <a role="menuitem" href="/courses.html#path">Recommended learning path</a>
+          <a role="menuitem" href="/df-010">DF-010 online course</a>
+          <a role="menuitem" href="/df-020">DF-020 online course</a>
+          <a role="menuitem" href="/df-030">DF-030 online course</a>
+        </div></div>
+      </div>
+      <div class="tab-dd">
+        <a href="../awareness.html"><span class="sw"></span><span class="label">Awareness</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="Awareness">
+          <a role="menuitem" href="/awareness.html#modules">Awareness modules</a>
+          <a role="menuitem" href="/awareness.html#community">Digital arrest scam safety</a>
+          <a role="menuitem" href="/awareness.html#why">Why it matters</a>
+          <a role="menuitem" href="/awareness.html#format">How sessions run</a>
+          <a role="menuitem" href="/#contact">Bring this training to your team</a>
+        </div></div>
+      </div>
+      <a href="/blog/"><span class="sw"></span><span class="label">Blog</span></a>
+    </div>
+    <div class="hdr-right">
+      <nav id="mobileNav">
+        <a href="../index.html#solutions">Solutions</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a href="../index.html#contact" class="cta-btn primary">Book a consultation</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="../index.html">VigilON</a> / DF-030 / Course access</div>
+      <span class="file-tag"><span class="dot"></span>Enrolled students</span>
+      <h1>DF-030 First Look at Forensic Tools</h1>
+      <p class="lede">Welcome. This page is for enrolled students only. Please do not share the link, the videos or the documents with others.</p>
+      <div class="p-hero-ctas">
+        <a href="#module-1" class="cta-btn primary" data-track="start">Start Module 1</a>
+        <a href="#certificate" class="cta-btn ghost">Final assessment</a>
+      </div>
+    </div>
+  </section>
+  <section class="mods" id="modules">
+    <div class="wrap narrow">
+      <h2>How the course works</h2>
+      <p class="sub">Work through the modules in order. In each one, watch the video, try the activity, then take the quiz. Use the same email address you enrolled with in every quiz. The activities are for your own practice and you do not submit them. The quizzes give instant feedback and do not affect your certificate.</p>
+      <div class="steps">
+        <div class="step"><b>1 · WATCH</b><p>About five minutes of video per module. Module 5 is a little longer.</p></div>
+        <div class="step"><b>2 · PRACTISE</b><p>A hands-on activity of 30 to 45 minutes on your own computer.</p></div>
+        <div class="step"><b>3 · CHECK</b><p>A five-question quiz with instant feedback.</p></div>
+        <div class="step"><b>4 · FINISH</b><p>Final assessment and a one-page case note.</p></div>
+      </div>
+      <p class="dl"><b>Downloads:</b> <a href="DF-030_Quick-Reference_c52a9f13.pdf" target="_blank" rel="noopener" data-track="handout">Quick reference handout (PDF)</a> &nbsp;·&nbsp; <a href="DF-030_Evidence-Inventory-and-Case-Note-Template_c52a9f13.pdf" target="_blank" rel="noopener" data-track="template">Evidence inventory and case note template (PDF)</a> &nbsp;·&nbsp; <a href="DF030-DEMO-01_OFFICE-USB_c52a9f13.zip" data-track="image2">Practice image (ZIP)</a></p>
+      <div style="height:36px"></div>
+      <article class="mod" id="module-1">
+  <div class="mod-head"><span class="mod-n">Module 1</span><h3>Set up your lab and verify your evidence</h3><div class="mod-meta"><span>4:36 video</span><span>30 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">What FTK Imager and Autopsy are for, installing both free tools, and verifying the practice image with a SHA-256 hash before you open it.</p>
+  <div class="player" data-vid="2mT_P89Vmgk" data-title="DF-030 Module 1: Set up your lab and verify your evidence"><button type="button" class="play" aria-label="Watch Module 1"><span class="tri"></span><span>Watch Module 1</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/2mT_P89Vmgk" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <div class="scenario-box"><span class="tag">PRACTICE IMAGE AND TOOLS</span>
+<p>The practice image is a copy of a made-up USB drive from a made-up company. Every name, number and file in it is invented. Practise only on made-up data, or on data you have clear permission to use.</p>
+<p><a class="cta-btn primary" href="DF030-DEMO-01_OFFICE-USB_c52a9f13.zip" data-track="image">Download the practice image (ZIP, 128 KB)</a></p>
+<ol class="facts"><li>Save the ZIP in a new folder, for example <code>DF030</code> on your desktop, then right-click it and choose Extract All. You get one file, <code>DF030-DEMO-01_OFFICE-USB.dd</code>, which is 67,108,864 bytes.</li><li>Verify that file before you open it. The SHA-256 must match this value, character for character:<br><code>31c9ab0c7aa4f19276bc0bdadf0336014a52fd66ffd6ac266f95017ef867d161</code></li></ol>
+<p><b>Tools (both free, Windows only):</b> FTK Imager from <a href="https://www.exterro.com" target="_blank" rel="noopener">Exterro</a> (the download goes through a short form) and Autopsy from <a href="https://www.autopsy.com" target="_blank" rel="noopener">autopsy.com</a>. You need a 64-bit Windows 10 or 11 computer with about 8 GB of memory and 10 GB of free disk space. Menu names can differ slightly between versions.</p></div>
+  <details class="act"><summary>Activity for Module 1</summary><div class="act-body"><ol><li>Install FTK Imager and Autopsy.</li><li>Download the practice image and save it in a new folder.</li><li>In PowerShell run <code>Get-FileHash .\DF030-DEMO-01_OFFICE-USB.dd -Algorithm SHA256</code>.</li><li>Compare it with the published value. Note the date, time and time zone.</li><li>Write three lines in your notes: the file name, its size in bytes (67,108,864), and the hash.</li><li>Why do you verify a file you just downloaded?</li></ol></div></details>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1cnrPjWXrootndgg_uZyspTaD1Sq6BH3U5bafJTqXS5w/viewform" target="_blank" rel="noopener" data-track="quiz1">Take the Module 1 quiz</a></div>
+</article>
+
+<article class="mod" id="module-2">
+  <div class="mod-head"><span class="mod-n">Module 2</span><h3>FTK Imager: look without touching</h3><div class="mod-meta"><span>4:35 video</span><span>30 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Adding an image as evidence in FTK Imager, reading the tree, the file list and the viewer, spotting deleted files, and exporting files and a hash list.</p>
+  <div class="player" data-vid="1r_Uqspx1Bs" data-title="DF-030 Module 2: FTK Imager: look without touching"><button type="button" class="play" aria-label="Watch Module 2"><span class="tri"></span><span>Watch Module 2</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/1r_Uqspx1Bs" target="_blank" rel="noopener">Open on YouTube</a></p>
+  
+  <details class="act"><summary>Activity for Module 2</summary><div class="act-body"><p>Using FTK Imager, build a table with these columns for every file you can see: folder, file name, size, modified date, deleted (yes or no). Then answer:</p><ol><li>How many folders and how many files are there?</li><li>How many are marked deleted, and what are they called?</li><li>Export the hash list. Which two files have the same hash?</li><li>Where did you save your exports, and why not in the evidence folder?</li></ol></div></details>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1PR7ccnzcJ64KqQzXjJxxplUMvTjNmZV5wuFX8IdkHgo/viewform" target="_blank" rel="noopener" data-track="quiz2">Take the Module 2 quiz</a></div>
+</article>
+
+<article class="mod" id="module-3">
+  <div class="mod-head"><span class="mod-n">Module 3</span><h3>FTK Imager: create and verify a forensic image</h3><div class="mod-meta"><span>5:16 video</span><span>35 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Making an exact copy of a drive in the E01 format, verifying the copy with matching hashes, and recording it in your chain of custody.</p>
+  <div class="player" data-vid="k2hS44ostjg" data-title="DF-030 Module 3: FTK Imager: create and verify a forensic image"><button type="button" class="play" aria-label="Watch Module 3"><span class="tri"></span><span>Watch Module 3</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/k2hS44ostjg" target="_blank" rel="noopener">Open on YouTube</a></p>
+  
+  <details class="act"><summary>Activity for Module 3</summary><div class="act-body"><ol><li>In FTK Imager choose File, Create Disk Image, source Image File, and select the practice dd file.</li><li>Create an E01 image with case number DF030-DEMO-01, evidence number 1, your name as examiner, and the verify option ticked.</li><li>Save it in a new folder called Images.</li><li>Open the summary text file. Copy these into your notes: the tool version, the start and end times, the MD5 and SHA-1 values, and whether verification passed.</li><li>Fill in one chain of custody line for the image.</li><li>What would you do if the verification failed?</li></ol></div></details>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1xBq9le2aKlKsWhWLCcU_KlE9qTkQZmriAsIINwLPoDY/viewform" target="_blank" rel="noopener" data-track="quiz3">Take the Module 3 quiz</a></div>
+</article>
+
+<article class="mod" id="module-4">
+  <div class="mod-head"><span class="mod-n">Module 4</span><h3>Autopsy: build your first case</h3><div class="mod-meta"><span>4:47 video</span><span>35 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Creating a case in Autopsy, adding the E01 image, choosing the time zone, running the ingest modules, and finding your way around the window.</p>
+  <div class="player" data-vid="9qpVyHeiQ5g" data-title="DF-030 Module 4: Autopsy: build your first case"><button type="button" class="play" aria-label="Watch Module 4"><span class="tri"></span><span>Watch Module 4</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/9qpVyHeiQ5g" target="_blank" rel="noopener">Open on YouTube</a></p>
+  
+  <details class="act"><summary>Activity for Module 4</summary><div class="act-body"><ol><li>Create a new Autopsy case named DF030-DEMO-01 in a new cases folder, with your name as examiner.</li><li>Add your E01 as a data source with time zone Asia/Kolkata.</li><li>Select these ingest modules: Recent Activity, Hash Lookup, File Type Identification, Extension Mismatch Detector, Embedded File Extractor, Picture analysis or EXIF, Keyword Search.</li><li>When ingest finishes, expand the Data Sources tree. How many folders are there? Which folder holds the photos?</li><li>Under File Views, find the deleted files. Write down their names.</li><li>Why did you add the E01 and not the original file?</li></ol></div></details>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1aopdo2JRjvQfXjs76urW8bB5UTvryaM80ivNcPzlqGE/viewform" target="_blank" rel="noopener" data-track="quiz4">Take the Module 4 quiz</a></div>
+</article>
+
+<article class="mod" id="module-5">
+  <div class="mod-head"><span class="mod-n">Module 5</span><h3>Autopsy: find, tag and report</h3><div class="mod-meta"><span>6:41 video</span><span>45 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Asking the case five questions, tagging your key findings, creating a report from the tagged items, and writing a one-page case note.</p>
+  <div class="player" data-vid="nMNmUOxqzUU" data-title="DF-030 Module 5: Autopsy: find, tag and report"><button type="button" class="play" aria-label="Watch Module 5"><span class="tri"></span><span>Watch Module 5</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/nMNmUOxqzUU" target="_blank" rel="noopener">Open on YouTube</a></p>
+  
+  <details class="act"><summary>Activity for Module 5</summary><div class="act-body"><p>Using your Autopsy case, answer these and write a one-page case note. Use the <a href="DF-030_Evidence-Inventory-and-Case-Note-Template_c52a9f13.pdf" target="_blank" rel="noopener">evidence inventory and case note template (PDF)</a> or your own page. You email it to us, as described under Final assessment and certificate below.</p><ol><li>What file system and volume label does the drive have, and how large is the image?</li><li>How many files are on the drive that are not deleted, and in which four folders?</li><li>Which files were deleted? Could you recover them in full? What do they contain?</li><li>Which file's name does not match its content? What is it really?</li><li>Which files are identical? There are two pairs. How do you know?</li><li>What do the photos show about camera and date taken?</li><li>Where does the keyword Kestrel appear?</li><li>List two things the evidence cannot tell you.</li></ol></div></details>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1Yw97KjvaUgGvDhU8l5D8W8eMDC2lLikYkdIP1n45Djo/viewform" target="_blank" rel="noopener" data-track="quiz5">Take the Module 5 quiz</a></div>
+</article>
+    </div>
+  </section>
+  <section class="cert" id="certificate">
+    <div class="wrap narrow">
+      <h2>Final assessment and certificate</h2>
+      <p>When you have finished all five modules, take the final assessment and send us your one-page case note from Module 5.</p>
+      <ul><li>The final assessment has 10 questions. The pass mark is 70 percent.</li><li>Email your one-page case note as a PDF or Word file to <a href="mailto:asharma@vigilon.in?subject=DF-030%20case%20note">asharma@vigilon.in</a> with the subject "DF-030 case note" and your name. Use the email address you enrolled with.</li><li>You receive a certificate of completion when you pass the final assessment and your case note is accepted.</li></ul>
+      <div class="note" id="case-note-checklist"><strong>How your case note is checked</strong>
+        <p style="margin:8px 0 6px;">Your case note is accepted when it meets all five points:</p>
+        <ol style="margin:0 0 10px;padding-left:20px;">
+          <li>It is one page and is based on your own Autopsy case for the practice image.</li>
+          <li>It names the image and gives its SHA-256 value, and says which tools you used.</li>
+          <li>It states facts with the file or folder each one comes from, and keeps opinions separate and labelled as opinions.</li>
+          <li>It names two things the evidence cannot tell you.</li>
+          <li>It does not accuse or name any person as the owner of the drive.</li>
+        </ol>
+        <p style="margin:0;">We reply within 7 days. If your case note is not accepted, we tell you what to fix and you may send it once more at no charge. We send your certificate within 3 working days of accepting your case note.</p>
+      </div>
+      <p><strong>About the certificate.</strong> It records that you completed an introductory course. It is not an accredited qualification.</p>
+      <p><a class="cta-btn primary" href="https://docs.google.com/forms/d/1VrqPknYm9wMwo_aMFgHPWabFC644VFza7cFNFJX3yiY/viewform" target="_blank" rel="noopener" data-track="final">Open the final assessment</a></p>
+    </div>
+  </section>
+  <section class="faq" id="faq">
+    <div class="wrap narrow">
+      <h2>Need help?</h2>
+      <p>Write to <a href="mailto:asharma@vigilon.in">asharma@vigilon.in</a> with your name and the email you enrolled with. See the <a href="../terms/">Terms</a> and the <a href="../refund-policy/">Refund policy</a>.</p>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.player').forEach(function(p){
+    p.querySelector('.play').addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.vid+'?autoplay=1&rel=0&cc_load_policy=1';
+      f.title=p.dataset.title;f.allow='accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+      p.innerHTML='';p.appendChild(f);
+      if(window.gtag)gtag('event','df030_video_play',{video_title:p.dataset.title});
+    });
+  });
+  document.querySelectorAll('[data-track]').forEach(function(a){
+    a.addEventListener('click',function(){if(window.gtag)gtag('event','df030_click',{target:a.dataset.track});});
+  });
+})();
+</script>
+
+<footer>
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="../index.html" class="logo" style="color:#fff;">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none">
+          <path d="M7 5l9 21 9-21" stroke="#37d6b3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 6v5" stroke="#e2933e" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M12.5 8a5 5 0 107 0" stroke="#e2933e" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        VigilON
+      </a>
+      <p>CMMC compliance, digital forensics &amp; cybersecurity awareness courses, for teams across the US and India.</p>
+      <span class="footer-tag">A Hora Technologies company</span>
+      <div class="social-row">
+        <span class="social-label mono">FOLLOW VIGILON</span>
+        <a href="https://www.linkedin.com/company/143994050/" target="_blank" rel="noopener" aria-label="VigilON on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://www.instagram.com/_vigilon/" target="_blank" rel="noopener" aria-label="VigilON on Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">COMPLIANCE</h5>
+      <a href="../compliance.html#services">Gap analysis &amp; SSP</a>
+      <a href="../compliance.html#services">Assessment prep</a>
+      <a href="../compliance.html#services">Managed compliance</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">DIGITAL FORENSICS</h5>
+      <a href="../courses.html#courses">Starter courses</a>
+      <a href="../courses.html#courses">Core track DF-101+</a>
+      <a href="../courses.html#courses">Expert testimony DF-310</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">AWARENESS</h5>
+      <a href="../awareness.html">Phishing &amp; social engineering</a>
+      <a href="../awareness.html">Password &amp; access hygiene</a>
+      <a href="../awareness.html">Incident reporting habits</a>
+      <a href="../awareness.html#community">Digital arrest scam safety</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 VigilON, a Hora Technologies company. All rights reserved.</span>
+    <span>Registered as a proprietorship — Hora Technologies · <a href="../privacy/">Privacy notice</a> · <a href="../terms/">Terms</a> · <a href="../refund-policy/">Refunds</a></span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

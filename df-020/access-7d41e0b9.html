@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JEZFE3C7RF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JEZFE3C7RF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DF-020 course access | VigilON</title>
+<meta name="description" content="Private course page for enrolled DF-020 students.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  :root{
+    --hdr-line:var(--l-line); --hdr-ink:var(--l-ink); --hdr-ink-soft:var(--l-ink-soft);
+    --tab-bg:var(--l-bg-raised); --tab-active-bg:var(--l-teal-deep); --tab-active-ink:#fff;
+    --ft-line:var(--d-line); --ft-ink-soft:var(--d-ink-soft); --ft-ink:var(--d-ink); --ft-accent:var(--d-mint);
+    --ft-tag-bg:var(--d-mint-soft); --ft-tag-ink:var(--d-mint); --ft-input-bg:#142420; --ft-btn-ink:#06201b;
+  }
+  body{background:var(--l-bg);color:var(--l-ink);}
+  header{background:rgba(240,242,238,0.92);}
+  .cta-btn.primary{background:var(--l-teal-deep);color:#fff;}
+  .cta-btn.primary:hover{background:var(--l-teal);box-shadow:var(--shadow-md);}
+  .cta-btn.ghost{background:transparent;border:1px solid var(--l-line);color:var(--l-ink);}
+  .cta-btn.ghost:hover{background:var(--l-ink);color:#fff;}
+  footer{background:var(--d-bg);}
+
+  /* hero */
+  .p-hero{padding:64px 0 60px;border-bottom:1px solid var(--l-line);position:relative;overflow:hidden;}
+  .p-hero::before{content:"";position:absolute;top:-80px;right:-140px;width:520px;height:520px;background:radial-gradient(circle, rgba(15,122,108,0.12) 0%, rgba(15,122,108,0) 70%);pointer-events:none;}
+  .p-hero .wrap{position:relative;z-index:1;}
+  .crumb{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-ink-soft);margin-bottom:20px;}
+  .crumb a{color:var(--l-teal-deep);text-decoration:none;}
+  .file-tag{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);background:var(--l-teal-tint);border:1px solid var(--l-teal);padding:6px 12px;border-radius:20px;margin-bottom:22px;}
+  .file-tag .dot{width:6px;height:6px;background:var(--l-amber);border-radius:50%;}
+  .p-hero h1{font-size:46px;line-height:1.08;letter-spacing:-0.01em;max-width:16ch;margin-bottom:18px;}
+  .p-hero p.lede{font-size:17.5px;color:var(--l-ink-soft);max-width:60ch;margin-bottom:24px;}
+  .meta-row{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--l-ink-soft);font-family:'IBM Plex Mono',monospace;margin-bottom:28px;}
+  .meta-row span{display:flex;align-items:center;gap:6px;}
+  .meta-row .sw{width:5px;height:5px;background:var(--l-teal);border-radius:50%;}
+  .p-hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+
+  /* article body */
+  .article{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .article .wrap{max-width:900px;}
+  .article-col{max-width:72ch;}
+  .article h2{font-size:28px;margin:0 0 16px;}
+  .article-col p{font-size:16px;line-height:1.7;color:var(--l-ink-soft);margin-bottom:18px;}
+  .article section + section{margin-top:48px;}
+
+  /* five domains */
+  .domain-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:8px;}
+  .domain-card{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:22px 18px;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;}
+  .domain-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--l-teal);}
+  .domain-card .icon-box{width:38px;height:38px;border-radius:8px;background:var(--l-teal-tint);display:flex;align-items:center;justify-content:center;margin-bottom:14px;}
+  .domain-card h4{font-size:15.5px;margin-bottom:6px;}
+  .domain-card p{font-size:12.5px;color:var(--l-ink-soft);margin-bottom:10px;}
+  .domain-card .course-ref{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);text-decoration:none;font-weight:600;}
+  .domain-card .course-ref:hover{text-decoration:underline;}
+
+  /* callout (golden rule) */
+  .callout{background:var(--l-amber-tint);border:1px solid var(--l-amber);border-radius:var(--radius);padding:28px 30px;margin:8px 0;}
+  .callout .tag{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8a5220;background:#fff;padding:4px 10px;border-radius:12px;margin-bottom:14px;}
+  .callout h3{font-size:19px;margin-bottom:10px;}
+  .callout p{font-size:15px;color:#5c4423;line-height:1.65;max-width:68ch;margin:0;}
+
+  /* scenario box */
+  .scenario-box{background:var(--l-bg-raised);border-left:3px solid var(--l-teal);border-radius:0 var(--radius) var(--radius) 0;padding:24px 28px;margin:8px 0;}
+  .scenario-box .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);margin-bottom:10px;display:block;}
+  .scenario-box p{font-size:15px;color:var(--l-ink-soft);line-height:1.65;margin:0;}
+
+  /* knowledge check */
+  .kcheck{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow-sm);}
+  .kcheck h3{font-size:18px;margin-bottom:14px;}
+  .kcheck ol{margin:0;padding-left:20px;}
+  .kcheck li{font-size:15px;color:var(--l-ink-soft);margin-bottom:10px;line-height:1.5;}
+  .kcheck li::marker{color:var(--l-teal-deep);font-weight:600;}
+
+  /* CTA */
+  .cta-wrap{padding:0 0 96px;}
+  .cta-banner{background:linear-gradient(120deg,var(--l-teal-deep) 0%,#0a4f46 45%,#0d3d35 100%);border-radius:16px;padding:56px 48px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative;overflow:hidden;}
+  .cta-banner::before{content:"";position:absolute;right:-60px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle, rgba(217,138,52,0.30) 0%, rgba(217,138,52,0) 70%);}
+  .cta-banner h2{font-size:27px;max-width:18ch;margin-bottom:8px;color:#fff;}
+  .cta-banner p{font-size:14.5px;max-width:40ch;color:#cfe6e0;margin:0;}
+  .cta-banner-ctas{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:1;}
+  .cta-btn.on-dark{background:var(--l-amber);color:#fff;}
+  .cta-btn.on-dark:hover{background:#c07322;}
+  .cta-btn.outline-dark{background:transparent;border:1px solid rgba(255,255,255,0.4);color:#fff;}
+  .cta-btn.outline-dark:hover{background:rgba(255,255,255,0.1);}
+
+  @media (max-width:980px){.domain-grid{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:880px){
+    .p-hero h1{font-size:32px;}
+    .domain-grid{grid-template-columns:1fr 1fr;}
+    .cta-banner{padding:36px 24px;}
+  }
+
+  .wrap.narrow{max-width:900px;}
+  .p-hero h1{max-width:22ch;}
+  .dl{margin:22px 0 0;font-size:15px;color:var(--l-ink-soft);}
+  .dl a{color:var(--l-teal-deep);font-weight:600;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0;}
+  .step{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:20px 18px;box-shadow:var(--shadow-sm);}
+  .step b{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);margin-bottom:8px;}
+  .step p{font-size:14px;color:var(--l-ink-soft);margin:0;line-height:1.5;}
+  .mods{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .mods h2,.cert h2,.enrol h2,.faq h2{font-size:28px;margin:0 0 10px;}
+  .mods .sub{color:var(--l-ink-soft);max-width:62ch;margin:0 0 32px;font-size:16px;line-height:1.6;}
+  .mod{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);margin-bottom:28px;scroll-margin-top:90px;}
+  .mod-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:6px;}
+  .mod-n{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-teal-deep);background:var(--l-teal-tint);border:1px solid var(--l-teal);padding:4px 10px;border-radius:14px;}
+  .mod h3{font-size:22px;margin:0;}
+  .mod-meta{display:flex;gap:14px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--l-ink-soft);width:100%;}
+  .mod-desc{font-size:15.5px;color:var(--l-ink-soft);line-height:1.6;margin:10px 0 18px;max-width:68ch;}
+  .player{position:relative;aspect-ratio:16/9;background:#0a1210 radial-gradient(600px 300px at 80% 0%,rgba(55,214,179,.22),transparent);border-radius:12px;overflow:hidden;}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .play{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;gap:14px;background:transparent;border:0;color:#fff;font:600 18px 'IBM Plex Sans',sans-serif;cursor:pointer;}
+  .play .tri{width:64px;height:64px;border-radius:50%;background:var(--l-teal);display:grid;place-items:center;}
+  .play .tri::after{content:"";margin-left:5px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;}
+  .play:hover .tri{background:var(--l-teal-deep);}
+  .play:focus-visible{outline:3px solid var(--l-amber);outline-offset:-6px;}
+  .yt-note{font-size:12.5px;color:var(--l-ink-soft);margin:10px 0 18px;}
+  .yt-note a{color:var(--l-teal-deep);}
+  .act{border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg-raised);margin-bottom:16px;}
+  .act summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:15px;}
+  .act-body{padding:0 18px 16px;font-size:15px;color:var(--l-ink-soft);line-height:1.6;}
+  .act-body ol,.facts{padding-left:20px;margin:8px 0;}
+  .act-body li,.facts li{margin-bottom:6px;}
+  table.cmd{border-collapse:collapse;margin:10px 0 14px;width:100%;font-size:13.5px;}
+  table.cmd th,table.cmd td{border:1px solid var(--l-line);padding:8px 12px;text-align:left;vertical-align:top;}
+  table.cmd th{background:#fff;font-weight:600;white-space:nowrap;}
+  code{font-family:'IBM Plex Mono',monospace;font-size:.9em;word-break:break-all;}
+  .note{background:var(--l-amber-tint);border:1px solid var(--l-amber);border-radius:10px;padding:14px 18px;font-size:14.5px;color:#5c4423;line-height:1.6;margin:0 0 16px;}
+  .scenario-box{background:var(--l-bg-raised);border-left:3px solid var(--l-teal);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:0 0 16px;}
+  .scenario-box .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--l-teal-deep);display:block;margin-bottom:8px;}
+  .scenario-box p{font-size:14.5px;color:var(--l-ink-soft);margin:8px 0 0;}
+  .facts{font-size:14.5px;color:var(--l-ink-soft);line-height:1.55;}
+  .cta-btn.disabled{opacity:.55;cursor:not-allowed;pointer-events:none;}
+  .cert,.enrol,.faq{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .cert p,.faq p{font-size:16px;color:var(--l-ink-soft);line-height:1.7;max-width:70ch;margin:0 0 16px;}
+  .cert ul{color:var(--l-ink-soft);line-height:1.7;padding-left:20px;max-width:70ch;}
+  .enrol form{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);max-width:640px;margin-top:20px;}
+  .enrol label{display:block;font-size:13.5px;font-weight:600;margin:0 0 6px;}
+  .enrol input[type=text],.enrol input[type=email],.enrol select{width:100%;padding:11px 12px;border:1px solid var(--l-line);border-radius:8px;font:inherit;margin-bottom:16px;background:#fff;}
+  .enrol .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.5;color:var(--l-ink-soft);}
+  .enrol .consent input{margin-top:3px;}
+  .enrol .sent{display:none;background:var(--l-teal-tint);border:1px solid var(--l-teal);border-radius:10px;padding:16px 18px;margin-top:16px;font-size:15px;}
+  .enrol .err{display:none;color:#a33;font-size:14px;margin-top:10px;}
+  .enrol button.cta-btn{border:0;cursor:pointer;font:inherit;font-weight:600;}
+  .faq details{border-bottom:1px solid var(--l-line);padding:14px 0;max-width:70ch;}
+  .faq summary{cursor:pointer;font-weight:600;}
+  .faq details p{margin:10px 0 0;}
+  @media (max-width:880px){.steps{grid-template-columns:1fr 1fr;}.mod{padding:20px;}}
+
+  .price-tag{display:inline-flex;align-items:baseline;gap:10px;margin:18px 0 0;}
+  .price-tag b{font-size:40px;font-family:'IBM Plex Sans',sans-serif;color:var(--l-teal-deep);}
+  .price-tag span{font-size:14px;color:var(--l-ink-soft);}
+  .syl{padding:72px 0;border-bottom:1px solid var(--l-line);}
+  .syl h2{font-size:28px;margin:0 0 10px;}
+  .syl .sub{color:var(--l-ink-soft);max-width:62ch;margin:0 0 28px;font-size:16px;line-height:1.6;}
+  .syl-grid{display:grid;grid-template-columns:1fr;gap:14px;}
+  .syl-item{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow-sm);}
+  .syl-item .mod-n{display:inline-block;margin-bottom:8px;}
+  .syl-item h3{font-size:19px;margin:0 0 6px;}
+  .syl-item p{margin:0;color:var(--l-ink-soft);font-size:15px;line-height:1.55;}
+  .buybox{background:#fff;border:1px solid var(--l-line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);max-width:640px;margin-top:20px;}
+  .buybox ul{padding-left:20px;color:var(--l-ink-soft);line-height:1.7;margin:10px 0 18px;}
+  .legal{font-size:13.5px;color:var(--l-ink-soft);margin-top:14px;}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav-row">
+    <a href="../index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none">
+        <path d="M7 5l9 21 9-21" stroke="#0a4f46" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 6v5" stroke="#d98a34" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M12.5 8a5 5 0 107 0" stroke="#d98a34" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      VigilON
+    </a>
+    <div class="tab-switch">
+      <div class="tab-dd">
+        <a href="../compliance.html"><span class="sw"></span><span class="label">Compliance</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="CMMC resources">
+          <a role="menuitem" href="/cmmc-level-1-guide">Explore the CMMC Level 1 Guide</a>
+          <a role="menuitem" href="/cmmc-level-1-readiness-check">CMMC Level 1 Readiness Check</a>
+          <span class="dd-soon" aria-disabled="true">Explore the CMMC Level 2 Guide<em>Coming soon</em></span>
+          <a role="menuitem" href="/cmmc-level-2-score-calculator">CMMC Level 2 Score Calculator</a>
+        </div></div>
+      </div>
+      <div class="tab-dd">
+        <a href="../courses.html" class="active"><span class="sw"></span><span class="label">Digital Forensics</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="Digital forensics">
+          <a role="menuitem" href="/courses.html#courses">Course catalog</a>
+          <a role="menuitem" href="/courses.html#path">Recommended learning path</a>
+          <a role="menuitem" href="/df-010">DF-010 online course</a>
+          <a role="menuitem" href="/df-020">DF-020 online course</a>
+          <a role="menuitem" href="/df-030">DF-030 online course</a>
+        </div></div>
+      </div>
+      <div class="tab-dd">
+        <a href="../awareness.html"><span class="sw"></span><span class="label">Awareness</span></a>
+        <div class="dd-menu"><div class="dd-panel" role="menu" aria-label="Awareness">
+          <a role="menuitem" href="/awareness.html#modules">Awareness modules</a>
+          <a role="menuitem" href="/awareness.html#community">Digital arrest scam safety</a>
+          <a role="menuitem" href="/awareness.html#why">Why it matters</a>
+          <a role="menuitem" href="/awareness.html#format">How sessions run</a>
+          <a role="menuitem" href="/#contact">Bring this training to your team</a>
+        </div></div>
+      </div>
+      <a href="/blog/"><span class="sw"></span><span class="label">Blog</span></a>
+    </div>
+    <div class="hdr-right">
+      <nav id="mobileNav">
+        <a href="../index.html#solutions">Solutions</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <a href="../index.html#contact" class="cta-btn primary">Book a consultation</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="../index.html">VigilON</a> / DF-020 / Course access</div>
+      <span class="file-tag"><span class="dot"></span>Enrolled students</span>
+      <h1>DF-020 Cybersecurity Basics for Investigators</h1>
+      <p class="lede">Welcome. This page is for enrolled students only. Please do not share the link, the videos or the documents with others.</p>
+      <div class="p-hero-ctas">
+        <a href="#module-1" class="cta-btn primary" data-track="start">Start Module 1</a>
+        <a href="#certificate" class="cta-btn ghost">Final assessment</a>
+      </div>
+    </div>
+  </section>
+  <section class="mods" id="modules">
+    <div class="wrap narrow">
+      <h2>How the course works</h2>
+      <p class="sub">Work through the modules in order. In each one, watch the video, try the activity, then take the quiz. Use the same email address you enrolled with in every quiz. The activities are for your own practice and you do not submit them. The quizzes give instant feedback and do not affect your certificate.</p>
+      <div class="steps">
+        <div class="step"><b>1 · WATCH</b><p>About five minutes of video per module.</p></div>
+        <div class="step"><b>2 · PRACTISE</b><p>A short activity of 25 to 30 minutes.</p></div>
+        <div class="step"><b>3 · CHECK</b><p>A five-question quiz with instant feedback.</p></div>
+        <div class="step"><b>4 · FINISH</b><p>Final assessment and a one-page case note.</p></div>
+      </div>
+      <p class="dl"><b>Downloads:</b> <a href="DF-020_Quick-Reference_7d41e0b9.pdf" target="_blank" rel="noopener" data-track="handout">Quick reference handout (PDF)</a> &nbsp;·&nbsp; <a href="DF-020_Timeline-and-Case-Note-Template_7d41e0b9.pdf" target="_blank" rel="noopener" data-track="template">Timeline and case note template (PDF)</a></p>
+      <div style="height:36px"></div>
+      <article class="mod" id="module-1">
+  <div class="mod-head"><span class="mod-n">Module 1</span><h3>How computers store and record data</h3><div class="mod-meta"><span>5:17 video</span><span>25 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">The parts of a computer, what an operating system and a file system do, what delete really means, and where Windows and Linux record activity.</p>
+  <div class="player" data-vid="YStHP3QiOyU" data-title="DF-020 Module 1: How computers store and record data"><button type="button" class="play" aria-label="Watch Module 1"><span class="tri"></span><span>Watch Module 1</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/YStHP3QiOyU" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <details class="act"><summary>Activity for Module 1</summary><div class="act-body"><p>Priya works from a laptop. In one day she: (1) signs in at 9:05, (2) opens a spreadsheet from a shared drive, (3) visits a website and downloads a PDF, (4) plugs in a USB pen drive and copies a file, (5) sends an email with an attachment, (6) deletes the file from her Downloads folder, (7) signs out at 5:30.</p><ol><li>For each of the seven actions, write at least one trace it may leave and where you would look (for example event log, file timestamps, browser history, mail log).</li><li>After step 6, can the file still be found? Explain in two sentences.</li></ol></div></details>
+  
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1JkUU9HNz6JxcIbJqW_1g8c-5Sa9O5Mp4sKdixR3REME/viewform" target="_blank" rel="noopener" data-track="quiz1">Take the Module 1 quiz</a></div>
+</article>
+
+<article class="mod" id="module-2">
+  <div class="mod-head"><span class="mod-n">Module 2</span><h3>Networking essentials for investigators</h3><div class="mod-meta"><span>5:25 video</span><span>25 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">IP and MAC addresses, DNS, ports, what happens when you open a website, and where network traces are kept.</p>
+  <div class="player" data-vid="RF59E8xEn_M" data-title="DF-020 Module 2: Networking essentials for investigators"><button type="button" class="play" aria-label="Watch Module 2"><span class="tri"></span><span>Watch Module 2</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/RF59E8xEn_M" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <details class="act"><summary>Activity for Module 2</summary><div class="act-body"><p>An employee opens https://example-vendor.com from the office at 14:10 IST.</p><ol><li>List the four steps of the request in order: DNS lookup, connection on port 443, encryption set-up, request and response.</li><li>For each step, name one device or service that may hold a record.</li><li>If you only have the firewall log, which three facts can you state, and what can you not state?</li></ol><p class="soft">Hint: you can usually state the source device, the destination address and port, the time and the amount of data. You usually cannot state the page content or the person.</p></div></details>
+  
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1Q1j3sql1idrxMISIkgTdbgARbLe4y3lk7bVews5JTBg/viewform" target="_blank" rel="noopener" data-track="quiz2">Take the Module 2 quiz</a></div>
+</article>
+
+<article class="mod" id="module-3">
+  <div class="mod-head"><span class="mod-n">Module 3</span><h3>Security fundamentals</h3><div class="mod-meta"><span>4:53 video</span><span>25 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">The CIA triad, threat, vulnerability and risk, authentication, and the difference between encryption and hashing.</p>
+  <div class="player" data-vid="VpYYSxf_uGk" data-title="DF-020 Module 3: Security fundamentals"><button type="button" class="play" aria-label="Watch Module 3"><span class="tri"></span><span>Watch Module 3</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/VpYYSxf_uGk" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <details class="act"><summary>Activity for Module 3</summary><div class="act-body"><p>Match each risk to the best control and to the part of the CIA triad it protects. Write your pairing and one sentence of reasoning for each.</p><p><b>Risks:</b> (a) a stolen password used from another country; (b) a lost laptop with customer data; (c) a staff member editing their own salary record; (d) ransomware locking the file server; (e) a former employee still able to sign in.</p><p><b>Controls:</b> multi-factor authentication; full-disk encryption; offline backups; access removal when staff leave (account lifecycle); audit logging with change approval.</p></div></details>
+  
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1hmVnI0pUu6FLJEvImkLNRS2Sc8JKdgqikuRAf2BG8xY/viewform" target="_blank" rel="noopener" data-track="quiz3">Take the Module 3 quiz</a></div>
+</article>
+
+<article class="mod" id="module-4">
+  <div class="mod-head"><span class="mod-n">Module 4</span><h3>Common attacks and the traces they leave</h3><div class="mod-meta"><span>4:32 video</span><span>30 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Phishing, malware, ransomware, credential theft, insider misuse and denial of service, the attack chain and indicators of compromise.</p>
+  <div class="player" data-vid="pD1Z8KgcpHQ" data-title="DF-020 Module 4: Common attacks and the traces they leave"><button type="button" class="play" aria-label="Watch Module 4"><span class="tri"></span><span>Watch Module 4</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/pD1Z8KgcpHQ" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <details class="act"><summary>Activity for Module 4</summary><div class="act-body"><p>At 08:50 an accountant receives an email "Invoice overdue" with a link. At 08:52 the browser visits an unfamiliar website. At 08:53 a new program appears in her Downloads folder and starts. At 09:10 her account signs in to the mail server from a city she has never worked in. At 09:25 a rule is created in her mailbox that forwards all mail containing "payment" to an outside address. At 11:00 the finance team receives a request to change a supplier's bank account.</p><ol><li>Name each attack type in the story.</li><li>Place each event in the attack chain.</li><li>List one trace and one place to find it for each event.</li><li>What would you ask IT to preserve first, and why?</li></ol></div></details>
+  
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1ThagcrDTxxfaA48711JvAck6mWH4SzFT8fepxyj8CD8/viewform" target="_blank" rel="noopener" data-track="quiz4">Take the Module 4 quiz</a></div>
+</article>
+
+<article class="mod" id="module-5">
+  <div class="mod-head"><span class="mod-n">Module 5</span><h3>Logs, time and your first response</h3><div class="mod-meta"><span>5:05 video</span><span>40 min activity</span><span>5-question quiz</span></div></div>
+  <p class="mod-desc">Log sources and how to read a log line, converting IST and UTC, the four phases of incident response, the first hour and a short case note.</p>
+  <div class="player" data-vid="s9qdIcoyJ-s" data-title="DF-020 Module 5: Logs, time and your first response"><button type="button" class="play" aria-label="Watch Module 5"><span class="tri"></span><span>Watch Module 5</span></button></div>
+  <p class="yt-note">Opens the video from YouTube. <a href="https://youtu.be/s9qdIcoyJ-s" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <details class="act"><summary>Activity for Module 5</summary><div class="act-body"><p>Use the made-up log extract below. All times are shown as recorded. You email your case note to us, as described under Final assessment and certificate below.</p><ol><li>Convert every time to IST and put the events in order.</li><li>Spot the source whose time zone differs and say how you know.</li><li>Write a one-page case note: purpose, what you reviewed, five findings with source and time, one limitation, and no accusations.</li><li>Name two logs you would ask to be preserved first.</li></ol></div></details>
+  <div class="scenario-box"><span class="tag">MADE-UP LOG EXTRACT FOR THE CASE NOTE</span><table class="cmd"><tr><th>Source</th><th>Recorded time</th><th>Event</th></tr><tr><th>Mail server (UTC)</th><td>03:20</td><td>Message "Invoice overdue" delivered to r.mehta</td></tr><tr><th>Proxy (IST)</th><td>08:53</td><td>r.mehta workstation visits invoice-portal-secure.example</td></tr><tr><th>Workstation event log (IST)</th><td>08:54</td><td>New program setup_invoice.exe started</td></tr><tr><th>Windows server event 4625 (IST)</th><td>09:02</td><td>3 failed sign-ins for admin01 from workstation</td></tr><tr><th>Windows server event 4624 (IST)</th><td>09:04</td><td>Successful sign-in for admin01 from workstation</td></tr><tr><th>Firewall (UTC)</th><td>04:15</td><td>2.4 GB sent from file server to external address 203.0.113.50</td></tr><tr><th>Windows server event 1102 (IST)</th><td>10:00</td><td>Security log cleared on file server</td></tr></table><p>Write facts as facts, with times and sources. Keep opinions separate and labelled. Never accuse a person.</p></div>
+  <div class="mod-cta"><a class="cta-btn primary" href="https://docs.google.com/forms/d/1QBxdUBaZvrcyx7zIEe5IQepV37FS0bK8q1UZCqymUZ8/viewform" target="_blank" rel="noopener" data-track="quiz5">Take the Module 5 quiz</a></div>
+</article>
+    </div>
+  </section>
+  <section class="cert" id="certificate">
+    <div class="wrap narrow">
+      <h2>Final assessment and certificate</h2>
+      <p>When you have finished all five modules, take the final assessment and send us your one-page case note from Module 5.</p>
+      <ul><li>The final assessment has 10 questions. The pass mark is 70 percent.</li><li>Email your one-page case note as a PDF or Word file to <a href="mailto:asharma@vigilon.in?subject=DF-020%20case%20note">asharma@vigilon.in</a> with the subject "DF-020 case note" and your name. Use the email address you enrolled with.</li><li>You receive a certificate of completion when you pass the final assessment and your case note is accepted.</li></ul>
+      <div class="note" id="case-note-checklist"><strong>How your case note is checked</strong>
+        <p style="margin:8px 0 6px;">Your case note is accepted when it meets all five points:</p>
+        <ol style="margin:0 0 10px;padding-left:20px;">
+          <li>It is one page and uses the log extract given in Module 5.</li>
+          <li>It states facts with times and sources, and keeps opinions separate and labelled as opinions.</li>
+          <li>It shows every time in IST and says which source used a different time zone.</li>
+          <li>It points out at least one limitation.</li>
+          <li>It does not accuse any person.</li>
+        </ol>
+        <p style="margin:0;">We reply within 7 days. If your case note is not accepted, we tell you what to fix and you may send it once more at no charge. We send your certificate within 3 working days of accepting your case note.</p>
+      </div>
+      <p><strong>About the certificate.</strong> It records that you completed an introductory course. It is not an accredited qualification.</p>
+      <p><a class="cta-btn primary" href="https://docs.google.com/forms/d/1yY7EVUWrYGOnmiDTXVV-dLBL-HbSkvvnc3E3vzr2TKI/viewform" target="_blank" rel="noopener" data-track="final">Open the final assessment</a></p>
+    </div>
+  </section>
+  <section class="faq" id="faq">
+    <div class="wrap narrow">
+      <h2>Need help?</h2>
+      <p>Write to <a href="mailto:asharma@vigilon.in">asharma@vigilon.in</a> with your name and the email you enrolled with. See the <a href="../terms/">Terms</a> and the <a href="../refund-policy/">Refund policy</a>.</p>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.player').forEach(function(p){
+    p.querySelector('.play').addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.vid+'?autoplay=1&rel=0&cc_load_policy=1';
+      f.title=p.dataset.title;f.allow='accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+      p.innerHTML='';p.appendChild(f);
+      if(window.gtag)gtag('event','df020_video_play',{video_title:p.dataset.title});
+    });
+  });
+  document.querySelectorAll('[data-track]').forEach(function(a){
+    a.addEventListener('click',function(){if(window.gtag)gtag('event','df020_click',{target:a.dataset.track});});
+  });
+})();
+</script>
+
+<footer>
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="../index.html" class="logo" style="color:#fff;">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none">
+          <path d="M7 5l9 21 9-21" stroke="#37d6b3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 6v5" stroke="#e2933e" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M12.5 8a5 5 0 107 0" stroke="#e2933e" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        VigilON
+      </a>
+      <p>CMMC compliance, digital forensics &amp; cybersecurity awareness courses, for teams across the US and India.</p>
+      <span class="footer-tag">A Hora Technologies company</span>
+      <div class="social-row">
+        <span class="social-label mono">FOLLOW VIGILON</span>
+        <a href="https://www.linkedin.com/company/143994050/" target="_blank" rel="noopener" aria-label="VigilON on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://www.instagram.com/_vigilon/" target="_blank" rel="noopener" aria-label="VigilON on Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">COMPLIANCE</h5>
+      <a href="../compliance.html#services">Gap analysis &amp; SSP</a>
+      <a href="../compliance.html#services">Assessment prep</a>
+      <a href="../compliance.html#services">Managed compliance</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">DIGITAL FORENSICS</h5>
+      <a href="../courses.html#courses">Starter courses</a>
+      <a href="../courses.html#courses">Core track DF-101+</a>
+      <a href="../courses.html#courses">Expert testimony DF-310</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="mono">AWARENESS</h5>
+      <a href="../awareness.html">Phishing &amp; social engineering</a>
+      <a href="../awareness.html">Password &amp; access hygiene</a>
+      <a href="../awareness.html">Incident reporting habits</a>
+      <a href="../awareness.html#community">Digital arrest scam safety</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 VigilON, a Hora Technologies company. All rights reserved.</span>
+    <span>Registered as a proprietorship — Hora Technologies · <a href="../privacy/">Privacy notice</a> · <a href="../terms/">Terms</a> · <a href="../refund-policy/">Refunds</a></span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
